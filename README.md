@@ -1,20 +1,123 @@
-# ExpenseTracker_Otter_Final
+📱 Expense Tracker Android App
 
-Advanced Expense Tracker (Jetpack Compose + Room + MVVM + Material3)
-Configured for Android Studio Otter (2025.2.1)
+A modern **Expense Tracker Android application** developed using **Kotlin**, **Jetpack Compose**, and **Firebase** as part of the **AICTE – EduSkills Android Developer Virtual Internship**.
+The app helps users record, manage, and analyze their daily income and expenses with a clean UI and real-time data synchronization.
 
-Versions:
-- Gradle wrapper: 8.5
-- Android Gradle Plugin: 8.5.0
-- Kotlin: 1.9.22
-- Compose Compiler: 1.6.0
-- minSdk: 24, targetSdk: 34
 
-Open in Android Studio:
-1. Unzip into your projects folder.
-2. File -> Open -> select ExpenseTracker_Otter_Final/build.gradle.kts
-3. Let Gradle download dependencies (one-time).
-4. Run on emulator or device.
+🚀 Features
 
-If you see a Gradle JVM / Java version mismatch, change Project Settings -> Gradle JVM to a JDK 17 installation.
+* 🔐 **User Authentication**
+
+  * Secure login & signup using Firebase Authentication
+* 💸 **Expense & Income Management**
+
+  * Add, edit, and delete transactions
+* 🗂️ **Category-wise Tracking**
+
+  * Organize expenses into categories (Food, Travel, Shopping, etc.)
+* 📊 **Dashboard & Analytics**
+
+  * View total balance, income, expenses, and summaries
+* 🔄 **Real-time Sync**
+
+  * Firebase Firestore sync across devices
+* 📱 **Modern UI**
+
+  * Built with Jetpack Compose & Material Design 3
+* 📶 **Offline Support**
+
+  * Local data storage using Room Database
+
+
+
+ 🛠️ Tech Stack
+
+* **Language:** Kotlin
+* **UI:** Jetpack Compose, Material Design 3
+* **Architecture:** MVVM (Model–View–ViewModel)
+* **Local Database:** Room
+* **Backend / Cloud:** Firebase Firestore
+* **Authentication:** Firebase Authentication
+* **Async Handling:** Coroutines & StateFlow
+* **IDE:** Android Studio
+
+
+
+ 🧩 Project Architecture
+
+The application follows **MVVM architecture** for clean separation of concerns:
+
+* **UI Layer:** Jetpack Compose screens
+* **ViewModel Layer:** Handles UI state & business logic
+* **Data Layer:**
+
+  * Room Database (offline-first)
+  * Firebase Firestore (cloud sync)
+
+
+
+
+## ⚙️ Setup & Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/shrithraj/Expense-Tracker-Android-App.git
+   
+
+2. Open the project in **Android Studio**
+
+3. Configure Firebase:
+
+   * Create a Firebase project
+   * Enable **Authentication** & **Firestore**
+   * Add `google-services.json` to `app/` directory
+
+4. Sync Gradle and run the app on an emulator or physical device
+
+
+
+🎓 Internship Details
+
+* **Internship:** Android Developer Virtual Internship
+* **Organized by:** EduSkills Foundation
+* **Supported by:** Google for Developers
+* **Duration:** April – June 2025
+* **Institution:** GITAM (Deemed to be University), Visakhapatnam
+
+This project was developed as part of the internship to gain hands-on experience in **real-world Android application development**.
+
+
+
+ 📈 Learning Outcomes
+
+* Hands-on experience with **Jetpack Compose**
+* Implemented **MVVM architecture**
+* Integrated **Firebase Authentication & Firestore**
+* Designed **responsive and modern UI**
+* Learned **Git & GitHub version control workflow**
+
+
+
+🔮 Future Enhancements
+
+* 📊 Advanced charts & insights
+* 🌙 Dark mode support
+* 📤 Export expenses to PDF/Excel
+* 🔔 Budget alerts & notifications
+
+
+ 👤 Author
+
+**Shrith Raj**
+🎓 B.Tech – Computer Science & Engineering
+🏫 GITAM School of CSE
+🔗 GitHub: [https://github.com/shrithraj](https://github.com/shrithraj)
+
+
+
+## 📄 License
+
+This project is developed for **educational and internship purposes**.
+
 
