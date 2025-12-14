@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local SDK config
+local.properties
+
+# Memory dump files
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
